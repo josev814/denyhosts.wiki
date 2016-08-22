@@ -26,8 +26,8 @@ we're going to install the daemon control to /var/local/denyhosts along with plu
 `# if [[ ! -d /var/local/denyhosts ]]; then mkdir -p /var/local/denyhosts; fi`
 
 install the daemon-control and make it accessible to root only
-`# cp daemon-control-dist /var/local/denyhosts/daemon-control
-# chmod 700 /var/local/denyhosts/daemon-control`
+`# cp daemon-control-dist /var/local/denyhosts/daemon-control`
+`# chmod 700 /var/local/denyhosts/daemon-control`
 
 make the plugin directory
 `# if [[ ! -d /var/local/denyhosts/plugins ]]; then mkdir -p /var/local/denyhosts/plugins; fi`
@@ -36,10 +36,10 @@ copy all the plugins from the repo to the denyhosts/plugins directory we created
 `# cp plugins/* /var/local/denyhosts/plugins/; `
 
 make the plugins that we want to run executable
-`# chmod 700 /var/local/denyhosts/plugins/iptablesRemoveIp.sh 
-# chmod +x /var/local/denyhosts/plugins/iptablesRemoveIp.sh 
-# chmod 700 /var/local/denyhosts/plugins/sendToSlack.py
-# chmod +x /var/local/denyhosts/plugins/sendToSlack.py`
+`# chmod 700 /var/local/denyhosts/plugins/iptablesRemoveIp.sh `
+`# chmod +x /var/local/denyhosts/plugins/iptablesRemoveIp.sh `
+`# chmod 700 /var/local/denyhosts/plugins/sendToSlack.py`
+`# chmod +x /var/local/denyhosts/plugins/sendToSlack.py`
 
 This will install denyhosts.conf to /etc.  
 `# cp denyhosts.conf /etc/denyhosts.conf`
